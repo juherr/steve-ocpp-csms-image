@@ -35,7 +35,7 @@ concurrency:
 
 env:
   # renovate: datasource=docker depName=lycheeverse/lychee
-  LYCHEE_IMAGE: "lycheeverse/lychee:0.24.2"
+  LYCHEE_IMAGE: "lycheeverse/lychee:0.25.0"
 
 jobs:
   links:
